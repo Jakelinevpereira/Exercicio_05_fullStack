@@ -1,0 +1,17 @@
+.error-container {
+  text-align: center;
+  padding: 2rem;
+  margin-top: 2rem;
+  background-color: #333; /* Fundo escuro para a mensagem */
+  border-radius: 8px;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.error-container p {
+  font-size: 1.2rem;
+  color: #ff5555; /* Cor vermelha para a mensagem de erro */
+  font-weight: bold;
+  margin: 0;
+}

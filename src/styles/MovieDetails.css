@@ -1,0 +1,80 @@
+/* src/styles/MovieDetails.css */
+
+.movie-details {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px;
+  background-color: #1e1e1e; /* Fundo levemente mais claro que o body */
+  border-radius: 10px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5); /* Sombra para dar profundidade */
+  margin-top: 40px;
+}
+
+.movie-details h1 {
+  font-size: 3rem;
+  color: #ffffff;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.details-content {
+  display: flex;
+  gap: 40px;
+  margin-top: 20px;
+  flex-wrap: wrap; /* Permite que o conteúdo se ajuste em telas menores */
+  justify-content: center;
+}
+
+.movie-poster {
+  width: 300px;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+}
+
+.details-info {
+  max-width: 600px;
+  text-align: left;
+}
+
+.details-info h2 {
+  font-size: 2rem;
+  color: #007bff; /* Título secundário em azul para destaque */
+  margin-top: 0;
+}
+
+.details-info p {
+  font-size: 1.1rem;
+  margin-bottom: 15px;
+  line-height: 1.8;
+}
+
+.details-info .rating {
+  font-weight: bold;
+  color: #f7d354; /* Cor amarela para a classificação */
+}
+
+.back-button {
+  margin-top: 30px;
+  padding: 10px 20px;
+  background-color: #333;
+  color: #e0e0e0;
+  border: none;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+.back-button:hover {
+  background-color: #007bff;
+}
+
+/* Estilo para a mensagem de erro ou de não encontrado */
+.movie-details .error-message {
+  font-size: 1.2rem;
+  color: #ff5555;
+  font-weight: bold;
+  text-align: center;
+}

@@ -1,0 +1,30 @@
+.favorites-page {
+  text-align: center;
+  padding: 2rem 0;
+}
+
+.favorites-page h1 {
+  font-size: 3rem;
+  color: #ffffff;
+  margin-bottom: 2rem;
+}
+
+.favorites-page p {
+  font-size: 1.2rem;
+  color: #888;
+  margin-top: 2rem;
+}
+
+/*
+ * Estilos para a lista de filmes.
+ * Você pode reutilizar a classe .movie-list da sua SearchPage.css aqui.
+ * Se você não quiser repetir o código, pode remover este trecho
+ * e garantir que o CSS de SearchPage.css seja importado globalmente
+ * (por exemplo, no App.css) ou que Favorites.jsx importe o CSS de SearchPage.
+ */
+.movie-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 20px;
+  margin-top: 2rem;
+}
